@@ -1,0 +1,28 @@
+{
+  "extends": "./tsconfig.base.json",
+  "compileOnSave": false,
+  "files": [],
+  "references": [
+    {
+      "path": "./apps/game"
+    },
+    {
+      "path": "./apps/control-panel"
+    },
+    {
+      "path": "./apps/server"
+    },
+    {
+      "path": "./packages/ui"
+    },
+    {
+      "path": "./packages/engine"
+    },
+    {
+      "path": "./packages/test"
+    },
+    {
+      "path": "./tools/tailwind-sync-plugin"
+    }
+  ]
+}
